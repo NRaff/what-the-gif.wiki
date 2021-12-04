@@ -1,6 +1,6 @@
 # Team Members
 
-| `Name`               | `Role`      |
+| `NAME`               | `ROLE`      |
 |:---------------------|:------------|
 | Nick Raff            | Lead        |
 | Adrian Rothschild    | Frontend    | 
