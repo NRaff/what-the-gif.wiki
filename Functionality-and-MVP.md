@@ -1,1 +1,13 @@
-placeholder
+- [ ] Users must create an account and log in to play What the GIF.
+- [ ] Users show page will display their top score, most used GIF, games won, and other achievements. 
+- [ ] Users can create and host a game to play with friends or use a code to join the game session.
+- [ ] Game GIF deck will be randomly generated on instantiation and will pull random GIFs from Giphy.
+- [ ] Players will receive a specified number of gifs from the game deck.
+- [ ] Players receive a new card at the start of a new round. 
+- [ ] Player will play a GIF from their hand, which will then be removed from the player deck.
+- [ ] Trick is updated with GIFs from all players.
+- [ ] Judge selects the "best" GIF from submitted GIFs.
+- [ ] Associated player will receive a point.
+- [ ] Game ends when one of the players receives a specific amount of points.
+- [ ] Stats from the game will be saved to the player's profile.
+- [ ] After the judge selects a winner and the round ends, the judge role will rotate to the next player.
