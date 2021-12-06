@@ -1,4 +1,5 @@
 # Team Members
+A detailed work breakdown can be found, [here](https://airtable.com/shrMH370D8YK4uadN)
 
 | `NAME`               | `ROLE`      |
 |:---------------------|:------------|
