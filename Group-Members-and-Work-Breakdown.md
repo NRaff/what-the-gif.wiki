@@ -38,6 +38,6 @@
 |             | `AM`                    | `PM`                    |
 |:------------|:------------------------|:------------------------|
 | `Monday`    | Backend Setup (Group)   | Backend Setup (Group)   |
-| `Tuesday`   | Backend Dev / Testing   | Backend Dev / Testing   |
-| `Wednesday` | Connect Back / Frontend | Connect Back / Frontend |
+| `Tuesday`   | Back / Front As Needed  | Back / Front As Needed  |
+| `Wednesday` | Back / Front As Needed  | Back / Front As Needed  |
 | `Thursday`  | Backend Refinement      | Frontend Refinement     |
